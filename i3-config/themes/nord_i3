@@ -1,0 +1,6 @@
+set $bg #2e3440
+set $bg-alt #3b4252
+set $ac #88c0d0
+set $fg #eceff4
+set $fb-alt #4c566a
+set $alert #bf616a

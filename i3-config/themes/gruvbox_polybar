@@ -1,0 +1,8 @@
+[colors]
+background = #282828
+background-alt = #3c3836
+foreground = #ebdbb2
+primary = #fabd2f
+secondary = #8ec07c
+alert = #cc241d
+disabled = #d79921
